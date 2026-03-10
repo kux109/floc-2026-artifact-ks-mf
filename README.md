@@ -1,4 +1,4 @@
-# MiniSAT-RL: FLoC 2026 Artifact Evaluation
+# SAT 2026 Artifacts Submission
 
 This repository contains the source code necessary to evaluate the **MiniSAT-RL** tool, demonstrating Context-Aware Dynamic Strategy Selection via Reinforcement Learning.
 
